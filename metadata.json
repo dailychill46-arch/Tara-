@@ -1,0 +1,6 @@
+{
+  "name": "Tara AI Assistant",
+  "description": "An intelligent voice assistant named Tara with voice control, sweet voice responses, HTML code generator, and device integration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
